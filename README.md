@@ -42,7 +42,9 @@
 | Solved **100+ DSA problems** across Arrays, Trees, Graphs & DP. | Qualified as a **Finalist** in Advaita HackFest 2024. | Led a **5-member team** in the System Dept (May–Jun 2025). |
 
 <div align="center">
-  <img src="https://leetcard.jacoblin.cool/Az3csjA9WH?theme=light&font=Karma" alt="LeetCode Stats" />
+  <a href="https://leetcode.com/u/Az3csjA9WH/" target="_blank">
+    <img src="https://leetcode-stats.vercel.app/api?username=Az3csjA9WH&theme=dark" alt="LeetCode Stats" />
+  </a>
 </div>
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
