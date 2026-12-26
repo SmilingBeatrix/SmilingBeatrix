@@ -10,17 +10,17 @@
 
 <br/><br/>
 
-<a href="https://YOUR_PORTFOLIO_LINK" target="_blank">
-  <img src="https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-</a>
 <a href="https://www.linkedin.com/in/biswabin-sarandeep-b42803346/" target="_blank">
   <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-<a href="mailto:YOUR_EMAIL@gmail.com">
+<a href="mailto:papunp626@gmail.com">
   <img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
-<a href="https://leetcode.com/u/Az3csiA9WH/" target="_blank">
+<a href="https://leetcode.com/u/Az3csjA9WH/" target="_blank">
   <img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+</a>
+<a href="https://github.com/SmilingBeatrix" target="_blank">
+  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 
 </div>
@@ -42,7 +42,7 @@
 | Solved **100+ DSA problems** across Arrays, Trees, Graphs & DP. | Qualified as a **Finalist** in Advaita HackFest 2024. | Led a **5-member team** in the System Dept (May–Jun 2025). |
 
 <div align="center">
-  <img src="https://leetcard.jacoblin.cool/Az3csiA9WH?theme=light&font=Karma" alt="LeetCode Stats" />
+  <img src="https://leetcard.jacoblin.cool/Az3csjA9WH?theme=light&font=Karma" alt="LeetCode Stats" />
 </div>
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
