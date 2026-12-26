@@ -8,12 +8,20 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7F5AF0&center=true&vCenter=true&width=435&lines=MERN+Stack+Developer;Full-Stack+Web+Engineer;Building+GenAI+%26+LLM+Apps;B.Tech+IT+%40+IIIT+Bhubaneswar" alt="Typing SVG" />
 </a>
 
-<br/>
+<br/><br/>
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://YOUR_PORTFOLIO_LINK)
-[![LinkedIn][(https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)](https://www.linkedin.com/in/biswabin-sarandeep-b42803346/)
-[![Email](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:papunp626@gmail.com)
-[![LeetCode][(https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/YOUR_LEETCODE)](https://leetcode.com/u/Az3csjA9WH/)
+<a href="https://YOUR_PORTFOLIO_LINK" target="_blank">
+  <img src="https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+</a>
+<a href="https://www.linkedin.com/in/biswabin-sarandeep-b42803346/" target="_blank">
+  <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:YOUR_EMAIL@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<a href="https://leetcode.com/u/Az3csiA9WH/" target="_blank">
+  <img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+</a>
 
 </div>
 
@@ -34,7 +42,7 @@
 | Solved **100+ DSA problems** across Arrays, Trees, Graphs & DP. | Qualified as a **Finalist** in Advaita HackFest 2024. | Led a **5-member team** in the System Dept (May–Jun 2025). |
 
 <div align="center">
-  <img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE?theme=light&font=Karma&ext=contest" alt="LeetCode Stats" />
+  <img src="https://leetcard.jacoblin.cool/Az3csiA9WH?theme=light&font=Karma" alt="LeetCode Stats" />
 </div>
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
@@ -92,28 +100,37 @@
 #### 🍽️ MessMate — Smart Campus Mess Management
 Full-stack MERN platform for IIIT Bhubaneswar featuring 4-role access control, JWT refresh-token rotation with HttpOnly cookies, QR meal passes, dual billing systems, and real-time Socket.IO notifications.
 
-[![Live Demo](https://img.shields.io/badge/▲_LIVE_DEMO-7F5AF0?style=for-the-badge)](https://messmate-r38e.onrender.com/)
-[![Source Code](https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SmilingBeatrix/MessMate)
+<a href="https://messmate-r38e.onrender.com/" target="_blank">
+  <img src="https://img.shields.io/badge/▲_LIVE_DEMO-7F5AF0?style=for-the-badge" alt="Live Demo" />
+</a>
+<a href="https://github.com/SmilingBeatrix/MessMate" target="_blank">
+  <img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
+</a>
 
 #### 🏙️ Civic Issue — Grievance Management Platform
 Full-stack civic issue reporting platform built with React, TypeScript, Node.js, Express, and MongoDB Atlas featuring JWT auth, image evidence uploads, and dual-track complaint lookup.
 
-[![Live Demo](https://img.shields.io/badge/▲_LIVE_DEMO-7F5AF0?style=for-the-badge)](https://civic-issue-e82d.onrender.com/)
-[![Source Code](https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SmilingBeatrix/Civic_issue)
+<a href="https://civic-issue-e82d.onrender.com/" target="_blank">
+  <img src="https://img.shields.io/badge/▲_LIVE_DEMO-7F5AF0?style=for-the-badge" alt="Live Demo" />
+</a>
+<a href="https://github.com/SmilingBeatrix/Civic_issue" target="_blank">
+  <img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
+</a>
 
 #### 📋 Dev_Track — Project & Task Manager
 Full-stack starter project for managing projects, tasks, deadlines, and team productivity.
 
-[![Source Code](https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SmilingBeatrix/Dev_Track)
+<a href="https://github.com/SmilingBeatrix/Dev_Track" target="_blank">
+  <img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
+</a>
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
 
 ### 📊 GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SmilingBeatrix&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <br/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SmilingBeatrix&theme=tokyonight" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SmilingBeatrix&theme=tokyonight" alt="Most Used Languages" />
+  <br/><br/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=SmilingBeatrix&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SmilingBeatrix&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
 </div>
