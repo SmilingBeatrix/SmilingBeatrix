@@ -16,7 +16,7 @@
 <a href="mailto:papunp626@gmail.com">
   <img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
-<a href="https://leetcode.com/u/Az3csjA9WH/" target="_blank">
+<a href="https://leetcode.com/u/Biswabinsarandeep/" target="_blank">
   <img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
 </a>
 <a href="https://github.com/SmilingBeatrix" target="_blank">
@@ -42,8 +42,8 @@
 | Solved **100+ DSA problems** across Arrays, Trees, Graphs & DP. | Qualified as a **Finalist** in Advaita HackFest 2024. | Led a **5-member team** in the System Dept (May–Jun 2025). |
 
 <div align="center">
-  <a href="https://leetcode.com/u/Az3csjA9WH/" target="_blank">
-    <img src="https://leetcode-stats.vercel.app/api?username=Az3csjA9WH&theme=dark" alt="LeetCode Stats" />
+  <a href="https://leetcode.com/u/Biswabinsarandeep/" target="_blank">
+    <img src="https://leetcard.jacoblin.cool/Biswabinsarandeep?theme=light&font=Karma" alt="LeetCode Stats" />
   </a>
 </div>
 
